@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/worldmodel/state.schema.json",
+  "title": "Memoric Surface State",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "map_id",
+    "target",
+    "profile",
+    "mode",
+    "seed",
+    "logical_time",
+    "branch",
+    "state_hash",
+    "entropy_policy",
+    "entropy_bits",
+    "coherence",
+    "hypotheses",
+    "claims",
+    "layer_state",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "map_id": {"type": "string", "format": "uuid"},
+    "target": {"type": "string"},
+    "profile": {"type": "string"},
+    "mode": {
+      "enum": ["behavioral", "architectural", "hybrid", "speculative"]
+    },
+    "seed": {"type": "integer"},
+    "logical_time": {"type": "integer", "minimum": 0},
+    "branch": {"type": "string"},
+    "parent_state_hash": {"type": "string"},
+    "state_hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "entropy_policy": {
+      "enum": ["conservative", "balanced", "exploratory"]
+    },
+    "entropy_bits": {"type": "number", "minimum": 0},
+    "coherence": {"type": "number", "minimum": 0, "maximum": 1},
+    "active_app": {"type": ["string", "null"]},
+    "open_windows": {"type": "array", "items": {"type": "string"}},
+    "ui": {"type": "object"},
+    "filesystem": {"type": "object"},
+    "hypotheses": {"type": "array", "items": {"type": "object"}},
+    "claims": {"type": "array", "items": {"type": "object"}},
+    "layer_state": {"type": "object"},
+    "provenance": {"type": "object"}
+  },
+  "additionalProperties": false
+}
+

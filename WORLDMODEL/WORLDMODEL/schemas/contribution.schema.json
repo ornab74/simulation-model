@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/worldmodel/contribution.schema.json",
+  "title": "World-Model Contribution Proposal",
+  "type": "object",
+  "required": [
+    "proposal_id",
+    "map_id",
+    "base_state",
+    "proposed_state",
+    "summary",
+    "evidence",
+    "tests",
+    "state_diff",
+    "remaining_uncertainty",
+    "generated_content_disclosure"
+  ],
+  "properties": {
+    "proposal_id": {"type": "string"},
+    "map_id": {"type": "string"},
+    "base_state": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "proposed_state": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "summary": {"type": "string", "minLength": 1},
+    "evidence": {"type": "array", "items": {"type": "string"}},
+    "tests": {
+      "type": "object",
+      "required": ["failing_before", "passing_after"],
+      "properties": {
+        "failing_before": {"type": "array", "items": {"type": "string"}},
+        "passing_after": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "state_diff": {"type": "object"},
+    "replay": {"type": "object"},
+    "remaining_uncertainty": {"type": "array", "items": {"type": "string"}},
+    "generated_content_disclosure": {"const": true}
+  },
+  "additionalProperties": false
+}

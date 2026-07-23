@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research prototype, cite the software and the accompanying paper."
+title: "WORLDMODEL: Memoric Surface Terminal"
+type: software
+version: 0.2.0
+date-released: 2026-07-23
+authors:
+  - family-names: Janulis
+    given-names: Graylan
+license: GPL-3.0-or-later
+repository-code: "https://example.invalid/WORLDMODEL"
+abstract: >-
+  A provenance-first research prototype for booting, interacting with,
+  remembering, replaying, branching, and publishing world-model mapping
+  surfaces.
+

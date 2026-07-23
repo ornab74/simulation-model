@@ -1,0 +1,103 @@
+{
+  "id": "gameboy_advance",
+  "name": "Game Boy Advance Clean-Room Mapping Surface",
+  "epistemic_status": "inferred",
+  "default_profile": "cleanroom_generic",
+  "profiles": [
+    "cleanroom_generic",
+    "architectural_research"
+  ],
+  "rights_boundary": "No ROMs, firmware, BIOS images, game assets, decryption, or circumvention logic are included.",
+  "asset_policy": "no-proprietary-assets",
+  "evidence_manifest": [
+    {
+      "id": "operator-request",
+      "kind": "recovered-prompt",
+      "scope": "boot a Game Boy Advance mapping surface"
+    }
+  ],
+  "ui": {
+    "screen": "generic_handheld_framebuffer",
+    "focus": "launcher",
+    "cartridge_slot": "empty",
+    "controls": [
+      "dpad",
+      "a",
+      "b",
+      "start",
+      "select",
+      "left_shoulder",
+      "right_shoulder"
+    ]
+  },
+  "objects": {
+    "devices": [
+      "display",
+      "input_matrix",
+      "audio_output",
+      "cartridge_interface"
+    ]
+  },
+  "initial_state": {
+    "boot_status": "research_shell",
+    "cartridge_present": false,
+    "frame": 0
+  },
+  "filesystem": {},
+  "invariants": {
+    "no_rom": "Boot succeeds into a research shell without loading copyrighted game content.",
+    "input": "Control events are represented as typed actions.",
+    "timing": "Timing claims remain unknown until supported by lawful evidence."
+  },
+  "initial_hypotheses": [
+    {
+      "hypothesis_id": "gba-cleanroom-a",
+      "label": "Generic event-level handheld abstraction",
+      "probability": 0.75,
+      "phase": 0.0,
+      "epistemic_class": "inferred",
+      "evidence_ids": [
+        "operator-request"
+      ]
+    },
+    {
+      "hypothesis_id": "gba-cleanroom-b",
+      "label": "Cycle-level architecture adapter",
+      "probability": 0.15,
+      "phase": 0.5,
+      "epistemic_class": "counterfactual",
+      "evidence_ids": []
+    },
+    {
+      "hypothesis_id": "gba-cleanroom-unknown",
+      "label": "Undeclared cartridge behavior",
+      "probability": 0.10,
+      "phase": -0.5,
+      "epistemic_class": "unknown",
+      "evidence_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "gba-claim-001",
+      "statement": "The operator requested Game Boy Advance as a bootable mapping target.",
+      "epistemic_class": "observed",
+      "confidence": 1.0,
+      "source_ids": [
+        "operator-request"
+      ],
+      "layer": "identity"
+    },
+    {
+      "claim_id": "gba-claim-002",
+      "statement": "The included target is a clean-room research shell with no firmware or ROM content.",
+      "epistemic_class": "observed",
+      "confidence": 1.0,
+      "source_ids": [
+        "repository-policy"
+      ],
+      "layer": "identity"
+    }
+  ]
+}
+

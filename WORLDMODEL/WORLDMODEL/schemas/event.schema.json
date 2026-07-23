@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/worldmodel/event.schema.json",
+  "title": "World-Model Event Envelope",
+  "type": "object",
+  "required": [
+    "index",
+    "action",
+    "arguments",
+    "logical_time",
+    "parent_state_hash",
+    "resulting_state_hash",
+    "branch",
+    "epistemic_class",
+    "layer",
+    "event_hash"
+  ],
+  "properties": {
+    "index": {"type": "integer", "minimum": 0},
+    "action": {"type": "string", "minLength": 1},
+    "arguments": {"type": "object"},
+    "logical_time": {"type": "integer", "minimum": 0},
+    "parent_state_hash": {"type": "string"},
+    "resulting_state_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "branch": {"type": "string", "pattern": "^[A-Za-z0-9_.-]+$"},
+    "epistemic_class": {
+      "enum": ["observed", "inferred", "counterfactual", "speculative", "unknown"]
+    },
+    "layer": {
+      "enum": [
+        "sensorium",
+        "signals",
+        "objects",
+        "states",
+        "events",
+        "goals",
+        "plans",
+        "causal_model",
+        "meta_model",
+        "identity"
+      ]
+    },
+    "event_hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+  },
+  "additionalProperties": false
+}
+

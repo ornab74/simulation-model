@@ -1,0 +1,32 @@
+{
+  "artifacts": {
+    "paper/memoric_world_model_mapping_surfaces_research_paper.md": "4c012300a95dd726ed63e668b381b281b296e8f9b6bb01e956587c8176c7b380",
+    "prompts/expanded_400_prompt_cards.json": "036cc42822eea8bd9540885528135b340bbad5f7bd7eba44b550c5e65e038539",
+    "prompts/memoric_surface_terminal_expanded_prompting_map.md": "515a93f36fbad1fea65b5214d937dc2c11b4d2cb6f585b729107f36bde2f8e9b",
+    "prompts/reconstructed_252_prompt_cards.json": "faade9781605d7ce0286e14b3519f0f9f3260b2cd95f6f127348dafa669d51a5"
+  },
+  "generated_at": "2026-07-23",
+  "generated_content_disclosure": true,
+  "manual": {
+    "path": "prompts/memoric_surface_terminal_expanded_prompting_map.md",
+    "sha256": "515a93f36fbad1fea65b5214d937dc2c11b4d2cb6f585b729107f36bde2f8e9b",
+    "word_count_regex": 200205
+  },
+  "project": "WORLDMODEL",
+  "prompt_cards": {
+    "expanded_count": 400,
+    "known_original_id_mappings_preserved": [
+      178,
+      199,
+      222,
+      243
+    ],
+    "reconstructed_count": 252
+  },
+  "research_paper": {
+    "path": "paper/memoric_world_model_mapping_surfaces_research_paper.md",
+    "sha256": "4c012300a95dd726ed63e668b381b281b296e8f9b6bb01e956587c8176c7b380",
+    "word_count_regex": 6825
+  },
+  "version": "0.2.0"
+}

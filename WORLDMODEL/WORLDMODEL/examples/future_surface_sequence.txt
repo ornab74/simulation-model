@@ -1,0 +1,8 @@
+boot windows_12 --profile counterfactual_research --mode speculative --entropy exploratory --seed 12012
+interact set workspace=spatial
+branch create accessibility-first
+interact set navigation=voice-and-switch
+state save w12-accessibility-counterfactual
+verify replay
+report build
+

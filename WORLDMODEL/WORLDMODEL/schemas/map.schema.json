@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/worldmodel/map.schema.json",
+  "title": "World-Model Map",
+  "type": "object",
+  "required": [
+    "map",
+    "version",
+    "target",
+    "contract",
+    "evidence_manifest",
+    "ontology",
+    "transition_sets",
+    "prompt_packs",
+    "validation",
+    "snapshots",
+    "publication"
+  ],
+  "properties": {
+    "map": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "id": {"type": "string", "format": "uuid"}
+      },
+      "additionalProperties": false
+    },
+    "version": {"type": "string"},
+    "target": {
+      "type": "object",
+      "required": ["name", "status", "mode"],
+      "properties": {
+        "name": {"type": "string"},
+        "status": {
+          "enum": ["observed", "inferred", "counterfactual", "speculative", "unknown"]
+        },
+        "mode": {
+          "enum": ["behavioral", "architectural", "hybrid", "speculative"]
+        }
+      },
+      "additionalProperties": true
+    },
+    "contract": {"type": "object"},
+    "evidence_manifest": {
+      "type": "array",
+      "items": {"$ref": "evidence.schema.json"}
+    },
+    "ontology": {"type": "object"},
+    "transition_sets": {"type": "array", "items": {"type": "object"}},
+    "prompt_packs": {"type": "array", "items": {"type": "string"}},
+    "validation": {"type": "object"},
+    "snapshots": {"type": "array", "items": {"type": "string"}},
+    "publication": {
+      "type": "object",
+      "required": ["license", "generated_content_disclosure"],
+      "properties": {
+        "license": {"type": "string"},
+        "generated_content_disclosure": {"const": true}
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}
+

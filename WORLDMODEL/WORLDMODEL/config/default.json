@@ -1,0 +1,19 @@
+{
+  "schema_version": "0.2.0",
+  "entropy_policy": "balanced",
+  "seed": 0,
+  "asset_policy": "no-proprietary-assets",
+  "default_mode": "hybrid",
+  "replay": {
+    "canonical_json": true,
+    "hash": "sha256",
+    "logical_clock": true
+  },
+  "publication": {
+    "generated_content_disclosure": true,
+    "require_validation": true,
+    "require_state_diff": true,
+    "require_remaining_uncertainty": true
+  }
+}
+

@@ -1,0 +1,15 @@
+{
+  "boot_display_image": "a_high_detail_poster_like_infographic_tutorial.png",
+  "companion_prompt_card_count": 252,
+  "companion_prompt_cards": "memoric_surface_terminal_prompt_cards.json",
+  "companion_prompt_cards_file_id": "file_00000000612081f590109b82f1b6de37",
+  "created_at": "2026-07-23T05:19:00Z",
+  "document": "memoric_surface_terminal_50000_word_prompting_map.md",
+  "document_file_id": "file_00000000770c81fdb271358e2e2e94af",
+  "embedded_prompt_card_count": 97,
+  "note": "The Markdown manual is exactly 50,000 words using regex \\b[\\w'-]+\\b. The companion JSON retains the expanded prompt-card matrix.",
+  "prompt_card_count": 252,
+  "recovery_status": "metadata recovered; original bytes unavailable",
+  "sha256": "c024f98a54d606196533e5a5a1bba855a916700d03eb4c67f2496f964bddfc5d",
+  "word_count_regex": 50000
+}

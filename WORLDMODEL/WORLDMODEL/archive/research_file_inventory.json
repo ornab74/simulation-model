@@ -1,0 +1,33 @@
+[
+  {
+    "filename": "Pasted text.txt",
+    "file_id": "file_0000000010e8720c8df583909ffb8fa8",
+    "recovery_status": "historical bytes unavailable; concepts recovered",
+    "content_summary": "Chromatic Ribbon Safety trajectory control, safe-manifold open problems, world-model complexity, information bottleneck, adaptive safety evolution, and unified theory."
+  },
+  {
+    "filename": "extracted_replies.md",
+    "file_id": "file_00000000bd78722fa9865760979c1c9d",
+    "recovery_status": "historical bytes unavailable; concepts recovered",
+    "content_summary": "Extracted long-form research replies with equations and the LLM + SafetyNet + WorldModel joint-optimization proposal."
+  },
+  {
+    "filename": "main.md",
+    "file_id": "file_00000000daa0720cba0c5ce9d20e3db0",
+    "recovery_status": "historical bytes unavailable; concepts recovered",
+    "content_summary": "Ribbon correction dynamics, meta-learning update, complexity bounds, open problems, and future architectures."
+  },
+  {
+    "filename": "main.md",
+    "file_id": "file_00000000133071f5b26c9ea65f44f367",
+    "recovery_status": "historical duplicate/variant bytes unavailable",
+    "content_summary": "A second indexed main.md artifact with the same recovered research region."
+  },
+  {
+    "filename": "Chromatic Ribbon Safety: A Trajectory-Control Framework for Real-Time Language Model Monitoring",
+    "file_id": null,
+    "recovery_status": "title and content structure recovered; historical bytes unavailable",
+    "content_summary": "Expanded paper with abstract, architecture, training, experiments, failure modes, and future directions."
+  }
+]
+

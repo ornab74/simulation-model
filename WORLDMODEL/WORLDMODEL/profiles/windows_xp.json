@@ -1,0 +1,121 @@
+{
+  "id": "windows_xp",
+  "name": "Windows XP Behavioral Mapping Surface",
+  "epistemic_status": "inferred",
+  "default_profile": "home_sp3",
+  "profiles": [
+    "home_sp3",
+    "generic_xp"
+  ],
+  "rights_boundary": "No operating-system binaries, product keys, proprietary media, Microsoft artwork, or circumvention logic are included.",
+  "asset_policy": "no-proprietary-assets",
+  "evidence_manifest": [
+    {
+      "id": "conversation-ui-description",
+      "kind": "recovered-description",
+      "scope": "terminal composition and requested interaction sequence"
+    },
+    {
+      "id": "operator-supplied-lawful-traces",
+      "kind": "future-input",
+      "scope": "optional behavioral traces supplied by an authorized operator"
+    }
+  ],
+  "ui": {
+    "desktop": "early_2000s_generic",
+    "start_menu_open": false,
+    "focus": "desktop",
+    "taskbar": true,
+    "wallpaper": "generated_green_hill_blue_sky",
+    "media_state": "closed"
+  },
+  "objects": {
+    "desktop_icons": [
+      "documents",
+      "computer",
+      "network",
+      "recycle_bin",
+      "browser",
+      "media_player"
+    ],
+    "applications": [
+      "windows_media_player"
+    ]
+  },
+  "initial_state": {
+    "boot_status": "online",
+    "user_session": "research_operator",
+    "selected_theme": "generic_classic"
+  },
+  "filesystem": {
+    "MEMES/RICKROLL.MPV": {
+      "kind": "media",
+      "status": "synthetic-placeholder",
+      "title": "RICKROLL.MPV",
+      "content_included": false
+    },
+    "MEMES/DRAMATIC_CHIPMUNK.MP4": {
+      "kind": "media",
+      "status": "synthetic-placeholder",
+      "title": "DRAMATIC_CHIPMUNK.MP4",
+      "content_included": false
+    }
+  },
+  "invariants": {
+    "start_menu": "Clicking Start toggles or opens the Start Menu.",
+    "player_launch": "Launching the media player creates a player window and transfers focus.",
+    "file_open": "Opening a declared media placeholder changes the player state to playing.",
+    "rights": "No proprietary executable or media content is synthesized or distributed."
+  },
+  "initial_hypotheses": [
+    {
+      "hypothesis_id": "xp-ui-path-a",
+      "label": "Start Menu exposes the media player entry",
+      "probability": 0.62,
+      "phase": 0.0,
+      "epistemic_class": "inferred",
+      "evidence_ids": [
+        "conversation-ui-description"
+      ]
+    },
+    {
+      "hypothesis_id": "xp-ui-path-b",
+      "label": "Media player launches through a generic applications group",
+      "probability": 0.28,
+      "phase": 0.4,
+      "epistemic_class": "counterfactual",
+      "evidence_ids": []
+    },
+    {
+      "hypothesis_id": "xp-ui-path-unknown",
+      "label": "Exact historical menu placement is unresolved",
+      "probability": 0.10,
+      "phase": -0.2,
+      "epistemic_class": "unknown",
+      "evidence_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "xp-claim-001",
+      "statement": "The requested surface contains an XP-style desktop, Start Menu, and Windows Media Player interaction path.",
+      "epistemic_class": "observed",
+      "confidence": 1.0,
+      "source_ids": [
+        "conversation-ui-description"
+      ],
+      "layer": "identity"
+    },
+    {
+      "claim_id": "xp-claim-002",
+      "statement": "This profile is a generated behavioral map rather than a copy of Windows XP.",
+      "epistemic_class": "observed",
+      "confidence": 1.0,
+      "source_ids": [
+        "repository-policy"
+      ],
+      "layer": "identity"
+    }
+  ]
+}
+

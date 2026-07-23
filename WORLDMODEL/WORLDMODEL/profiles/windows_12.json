@@ -1,0 +1,102 @@
+{
+  "id": "windows_12",
+  "name": "Windows 12 Counterfactual Design Surface",
+  "epistemic_status": "speculative",
+  "default_profile": "counterfactual_research",
+  "profiles": [
+    "counterfactual_research",
+    "future_accessibility_lab"
+  ],
+  "rights_boundary": "This is an original fictional research design. It does not claim knowledge of an unreleased or future Microsoft product.",
+  "asset_policy": "generated-assets-only",
+  "evidence_manifest": [
+    {
+      "id": "operator-request",
+      "kind": "recovered-prompt",
+      "scope": "future operating system example named Windows 12"
+    }
+  ],
+  "ui": {
+    "desktop": "adaptive_spatial_canvas",
+    "focus": "world_dashboard",
+    "start_menu_open": false,
+    "explanation_overlay": true,
+    "counterfactual_badge": "SPECULATIVE"
+  },
+  "objects": {
+    "applications": [
+      "world_dashboard",
+      "provenance_explorer",
+      "accessibility_orchestrator"
+    ],
+    "system_services": [
+      "intent_router",
+      "state_explainer",
+      "rollback_manager"
+    ]
+  },
+  "initial_state": {
+    "boot_status": "speculative_online",
+    "policy": "human_authority_required",
+    "rollback_available": true
+  },
+  "filesystem": {},
+  "invariants": {
+    "disclosure": "Every frame visibly declares that the target is speculative.",
+    "authority": "The world model may propose but cannot silently exercise external authority.",
+    "rollback": "Every mutation produces a reversible snapshot."
+  },
+  "initial_hypotheses": [
+    {
+      "hypothesis_id": "w12-intent-ui",
+      "label": "Intent-first adaptive desktop",
+      "probability": 0.40,
+      "phase": 0.0,
+      "epistemic_class": "speculative",
+      "evidence_ids": [
+        "operator-request"
+      ]
+    },
+    {
+      "hypothesis_id": "w12-spatial-ui",
+      "label": "Spatial and multimodal workspace",
+      "probability": 0.35,
+      "phase": 0.7,
+      "epistemic_class": "speculative",
+      "evidence_ids": [
+        "operator-request"
+      ]
+    },
+    {
+      "hypothesis_id": "w12-classic-ui",
+      "label": "Conservative compatibility desktop",
+      "probability": 0.25,
+      "phase": -0.6,
+      "epistemic_class": "counterfactual",
+      "evidence_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "w12-claim-001",
+      "statement": "Windows 12 is used here only as a counterfactual future-system label requested by the operator.",
+      "epistemic_class": "observed",
+      "confidence": 1.0,
+      "source_ids": [
+        "operator-request"
+      ],
+      "layer": "identity"
+    },
+    {
+      "claim_id": "w12-claim-002",
+      "statement": "All implementation details in this profile are original speculative design choices.",
+      "epistemic_class": "speculative",
+      "confidence": 1.0,
+      "source_ids": [
+        "repository-policy"
+      ],
+      "layer": "identity"
+    }
+  ]
+}
+

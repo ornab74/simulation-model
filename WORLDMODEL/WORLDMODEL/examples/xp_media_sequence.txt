@@ -1,0 +1,12 @@
+# Deterministic interaction trace derived from the recovered conversation.
+# The media filenames are placeholders; no copyrighted media is included.
+boot windows_xp --profile home_sp3 --mode hybrid --entropy balanced --seed 42
+interact click start-menu
+interact launch windows-media-player
+interact open-file MEMES/RICKROLL.MPV
+state save xp-rickroll-placeholder
+interact open-file MEMES/DRAMATIC_CHIPMUNK.MP4
+state save xp-dramatic-chipmunk-placeholder
+verify replay
+report build
+

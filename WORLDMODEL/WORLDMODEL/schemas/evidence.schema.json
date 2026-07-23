@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/worldmodel/evidence.schema.json",
+  "title": "Evidence Record",
+  "type": "object",
+  "required": ["id", "kind", "scope"],
+  "properties": {
+    "id": {"type": "string"},
+    "kind": {
+      "enum": [
+        "primary-source",
+        "operator-trace",
+        "recovered-prompt",
+        "recovered-description",
+        "future-input",
+        "generated-test",
+        "unknown"
+      ]
+    },
+    "scope": {"type": "string"},
+    "uri": {"type": "string"},
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "license": {"type": "string"},
+    "captured_at": {"type": "string", "format": "date-time"},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}
+
