@@ -1,0 +1,10 @@
+{
+  "document": "memoric_surface_terminal_50000_word_prompting_map.md",
+  "word_count_regex": 50000,
+  "prompt_card_count": 252,
+  "sha256": "c024f98a54d606196533e5a5a1bba855a916700d03eb4c67f2496f964bddfc5d",
+  "companion_prompt_cards": "memoric_surface_terminal_prompt_cards.json",
+  "note": "The Markdown manual is exactly 50,000 words using regex \\b[\\w'-]+\\b. The companion JSON retains the expanded prompt-card matrix.",
+  "embedded_prompt_card_count": 97,
+  "companion_prompt_card_count": 252
+}
